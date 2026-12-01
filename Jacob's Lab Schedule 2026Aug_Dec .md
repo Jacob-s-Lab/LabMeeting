@@ -19,6 +19,6 @@
 | 2026/12/10 | Thur | 品妃 | 冠達 |Lab meeting||
 | 2026/12/15 | Tue | 陳弘昕老師實驗室 |  | Cross-lab meeting|時間 14:00 <br>地點：基醫505|
 | 2026/12/17 | Thur | Lary (IBD) | 鈺婷 | Lab meeting||
-| 2026/12/24 | Thur | Jacob | 家淇 |Lab meeting||
+| 2027/01/07 | Thur | Jacob | 家淇 |Lab meeting||
 
 
